@@ -18,3 +18,33 @@ review:
   policy:
     default:
       - g5
+factory:
+  repo: crewmill-scratch/standalone-lead-106
+  label: standalone-lead-106
+  base: main
+  reviewerLogin: aminry
+  reviewers:
+    g5:
+      name: G5
+      header:
+        source: "^\\s*### G5 (?:scoped )?(?:review|re-review|re-check|re-confirm|re-approve|re-approval) of #(?<number>\\d+) at (?<sha>[0-9a-f]{40})"
+        flags: ''
+      verdict:
+        approves:
+          source: ^APPROVE$
+          flags: ''
+        word:
+          source: \*\*(APPROVE|CHANGES|WITHDRAWN)
+          flags: ''
+    g6:
+      name: G6
+      header:
+        source: ^\s*(?:g6-approved|g6-(?<negative>changes|withdrawn)) (?<sha>[0-9a-f]{40})\b
+        flags: ''
+  requiredChecks:
+    - name: CI result
+      app:
+        id: 15368
+        slug: github-actions
+  mergeMethod: squash
+  holdLabel: hold
