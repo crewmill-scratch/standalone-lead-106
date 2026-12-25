@@ -1,0 +1,20 @@
+# The factory's settings for this repository.
+# Every field left out takes its default: the factory lists them in
+# docs/reference/project-file-defaults.md.
+version: 1
+preset: solo
+product:
+  repo: crewmill-scratch/standalone-lead-106
+  base: main
+  queueChecks:
+    - CI result
+landing:
+  queue:
+    engine: none
+builderSeats:
+  - role: platform
+    slots: 2
+review:
+  policy:
+    default:
+      - g5

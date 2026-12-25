@@ -1,0 +1,13 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  ci-result:
+    name: CI result
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
