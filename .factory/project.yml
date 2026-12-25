@@ -18,3 +18,8 @@ review:
   policy:
     default:
       - g5
+factory:
+  repo: crewmill-scratch/standalone-lead-106
+  label: standalone-lead-106
+  base: main
+  reviewerLogin: aminry
