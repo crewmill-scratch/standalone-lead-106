@@ -46,3 +46,5 @@ factory:
       app:
         id: 15368
         slug: github-actions
+  mergeMethod: squash
+  holdLabel: hold
