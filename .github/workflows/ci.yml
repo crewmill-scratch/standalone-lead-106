@@ -10,4 +10,5 @@ jobs:
     name: CI result
     runs-on: ubuntu-latest
     steps:
-      - run: echo ok
+      - uses: actions/checkout@v4
+      - run: sh tests/greeting.sh
